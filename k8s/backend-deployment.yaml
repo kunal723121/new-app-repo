@@ -3,6 +3,8 @@ kind: Deployment
 metadata:
   name: backend
   namespace: prod
+  annotations:
+    secret.reloader.stakater.com/reload: "backend-secret"
 spec:
   replicas: 3
   selector:
