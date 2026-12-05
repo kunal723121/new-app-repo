@@ -8,5 +8,5 @@ spec:
     app: backend
   ports:
     - port: 5000
-      targetPorts: 5000
-  type: ClusterIp
+      targetPort:  5000
+  type: ClusterIP
